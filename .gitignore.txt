@@ -1,0 +1,13 @@
+# Laravel
+/backend/vendor
+/backend/node_modules
+/backend/.env
+/backend/public/storage
+
+# Vue.js
+/customer-frontend/node_modules
+/customer-frontend/dist
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
